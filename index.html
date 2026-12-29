@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Astemix — Meus jogos</title>
 <meta name="description" content="Jogos criados por Astemix. Baixe e jogue Apocalypse Craft e acompanhe Fazenda Craft.">
+<link rel="icon" type="image/png" href="apocalypse-craft-icon.png">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
@@ -41,7 +42,8 @@
     display: flex; align-items: center; justify-content: center;
     font-size: 30px; font-weight: 800; color: #fff;
   }
-  .icone-apocalypse { background: linear-gradient(135deg, #37474f, #2e7d32); }
+  .icone-apocalypse { background: #1b2a1b; overflow: hidden; }
+  .icone img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .icone-fazenda { background: linear-gradient(135deg, #8d6e63, #7cb342); }
   .jogo h3 { font-size: 20px; margin-bottom: 4px; }
   .versao { color: #8fa3b0; font-size: 13px; }
@@ -74,7 +76,7 @@
 
   <article class="jogo">
     <div class="jogo-topo">
-      <div class="icone icone-apocalypse" aria-hidden="true">AC</div>
+      <div class="icone icone-apocalypse"><img src="apocalypse-craft-icon.png" alt="Ícone do Apocalypse Craft"></div>
       <div>
         <h3>Apocalypse Craft</h3>
         <span class="versao">Versão 1.4.0 · Android</span>
